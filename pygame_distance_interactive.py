@@ -29,7 +29,7 @@ try:
     ball_image = pygame.transform.scale(ball_image, (300, 120)) 
 except pygame.error as e:
     print(f"Error loading image: {e}")
-    print("Make sure 'ball.png' exists in the same directory as your script")
+    print("Make sure 'squirrel.png' exists in the same directory as your script")
     sys.exit()
 
 # Get image dimensions
